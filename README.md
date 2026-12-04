@@ -10,6 +10,10 @@ Computer science student exploring the space between software engineering and ma
 
 ## 01 / selected work
 
+**[RoadLab](https://github.com/rakshitahooda/road-accident-severity)**<br>
+A reproducible road accident severity study with grouped evaluation, local inference and a responsive interface.<br>
+`Python` `FastAPI` `Machine learning` `Reproducible research`
+
 **[KnowSphere AI](https://github.com/rakshitahooda/knowsphere-ai)**<br>
 A local-first document assistant built around retrieval-augmented generation. It indexes documents and connects answers to source passages.<br>
 `Python` `FastAPI` `React` `ChromaDB` `Ollama`
