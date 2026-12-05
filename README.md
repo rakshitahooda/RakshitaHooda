@@ -26,6 +26,14 @@ An interactive look at scheduling algorithms, from greedy strategies to weighted
 An interactive pixel-art project built around a grid.<br>
 `JavaScript` `Creative coding`
 
+**[GroundPick Lab](https://github.com/rakshitahooda/groundpick-lab)**<br>
+An offline object-picking simulator for language grounding with a transparent baseline.<br>
+`JavaScript` `Node.js` `Robotics`
+
+**[TransformTrack Lab](https://github.com/rakshitahooda/transformtrack-lab)**<br>
+An interactive prototype about object identity during physical change with synthetic case studies.<br>
+`Python` `Flask` `Computer vision`
+
 ## 02 / toolkit
 
 **Languages** · Python, C++, SQL, JavaScript<br>
