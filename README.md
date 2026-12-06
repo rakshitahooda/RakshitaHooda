@@ -34,6 +34,14 @@ An offline object-picking simulator for language grounding with a transparent ba
 An interactive prototype about object identity during physical change with synthetic case studies.<br>
 `Python` `Flask` `Computer vision`
 
+**[Traffic Violation Detection](https://github.com/rakshitahooda/traffic-violation-detection)**<br>
+A synthetic prototype that links plate reading and seatbelt checks in one evidence record with a demo video.<br>
+`Python` `Simulation` `Computer vision`
+
+**[Cortex Neuron Visual](https://github.com/rakshitahooda/cortex-neuron-visual)**<br>
+An artistic 3D prototype showing a cortex surface with neuron points and spike flashes.<br>
+`Python` `JavaScript` `3D visualization`
+
 ## 02 / toolkit
 
 **Languages** · Python, C++, SQL, JavaScript<br>
