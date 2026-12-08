@@ -42,6 +42,10 @@ A synthetic prototype that links plate reading and seatbelt checks in one eviden
 An artistic 3D prototype showing a cortex surface with neuron points and spike flashes.<br>
 `Python` `JavaScript` `3D visualization`
 
+**[Fake News Detection](https://github.com/rakshitahooda/fake-news-detection)**<br>
+A small Streamlit demo that classifies news text with TF-IDF and logistic regression.<br>
+`Python` `Streamlit` `Machine learning`
+
 ## 02 / toolkit
 
 **Languages** · Python, C++, SQL, JavaScript<br>
