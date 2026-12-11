@@ -46,6 +46,10 @@ An artistic 3D prototype showing a cortex surface with neuron points and spike f
 A small Streamlit demo that classifies news text with TF-IDF and logistic regression.<br>
 `Python` `Streamlit` `Machine learning`
 
+**[DistilBERT News Classification](https://github.com/rakshitahooda/Distillbert-Fake-news-detection-model)**<br>
+A Flask API and browser interface for educational news classification. Labels are predictions, not fact-checks.<br>
+`Python` `Flask` `DistilBERT`
+
 ## 02 / toolkit
 
 **Languages** · Python, C++, SQL, JavaScript<br>
